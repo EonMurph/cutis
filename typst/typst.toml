@@ -1,0 +1,6 @@
+[package]
+name = "cutis"
+version = "1.0.0"
+entrypoint = "cutis.typ"
+authors = ["Eoghan Murphy"]
+description = "A set of utility code for general documents."

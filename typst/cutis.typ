@@ -37,7 +37,7 @@
 ]
 
 // section types
-#let section(section_heading, section_level: 1, body) = {
-  heading(level: section_level, section_heading)
+#let section(section_heading, level: 1, body) = {
+  heading(level: level, section_heading)
   body
 }

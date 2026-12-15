@@ -41,3 +41,13 @@
   heading(level: level, section_heading)
   body
 }
+
+// replacements
+#let complete_arrows(body) = {
+  show "->": sym.arrow.r
+  show "<-": sym.arrow.l
+  show "|^": sym.arrow.t
+  show "|v": sym.arrow.b
+  body
+}
+
